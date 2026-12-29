@@ -174,7 +174,10 @@ User-Acquisition-Performance-Analysis/
 └── dashboard/
 Project structure is illustrative and should be updated to match the final repository.
 
-9. Conclusion
+## Live Power BI Dashboard
+[View Interactive Dashboard]((https://app.powerbi.com/links/Mk7JSQF9tJ?ctid=e7572e92-7aee-4713-a3c4-ba64888ad45f&pbi_source=linkShare&bookmarkGuid=4d07740e-1ee9-4f3c-b9e0-f6756b7dd55a))
+
+10. Conclusion
 Dự án sử dụng SQL để phân tích hiệu quả User Acquisition từ cấp Channel, Campaign đến Creative, đồng thời đánh giá chất lượng người chơi thông qua Funnel, Retention và Monetization.
 Kết quả cho thấy cơ hội cải thiện hiệu quả Marketing không chỉ nằm ở việc lựa chọn kênh quảng cáo mà còn ở việc tối ưu chiến dịch, phát triển Creative, cải thiện trải nghiệm người chơi và kiểm soát ngân sách dựa trên giá trị doanh thu.
 Project Note: NovaPlay Studio and all datasets used in this project are fictional. The analysis is an independent portfolio project for learning and demonstrating Marketing Analytics skills.
