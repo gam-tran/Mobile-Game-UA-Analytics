@@ -74,55 +74,47 @@ Dự án sử dụng SQL để tổng hợp, phân tích và đánh giá hiệu 
 4. Key Findings
 
 4.1. Overall Marketing Performance
-Tổng chi phí quảng cáo đạt $40,206.58, thu hút 22,907 lượt cài đặt.
-CPI trung bình đạt $1.76.
-ROAS D7 đạt 5.82%, trong khi ROAS D30 đạt 8.72%.
-Hiệu quả doanh thu chưa tương xứng với chi phí đầu tư quảng cáo.
-
+- Tổng chi phí quảng cáo đạt $40,206.58, thu hút 22,907 lượt cài đặt.
+- CPI trung bình đạt $1.76.
+- ROAS D7 đạt 5.82%, trong khi ROAS D30 đạt 8.72%.
+- Hiệu quả doanh thu chưa tương xứng với chi phí đầu tư quảng cáo.
 4.2. Channel Performance
-Unity Ads: Dẫn đầu về số lượt cài đặt, có CPI thấp nhất và ROAS D30 cao nhất.
-Google App Campaigns: Có D7 Retention và Revenue per Install cao nhất.
-ironSource: Có hiệu quả tương đối cân bằng giữa chi phí acquisition và khả năng duy trì người chơi.
-TikTok Ads: Có D7 Retention và ROAS D30 thấp nhất.
-
+- Unity Ads dẫn đầu về số lượt cài đặt, có CPI thấp nhất và ROAS D30 cao nhất.
+- Google App Campaigns có D7 Retention và Revenue per Install cao nhất.
+- ironSource có hiệu quả tương đối cân bằng giữa chi phí acquisition và khả năng duy trì người chơi.
+- TikTok Ads có D7 Retention và ROAS D30 thấp nhất.
 4.3. Campaign Performance
-Hiệu quả giữa các Campaign trong cùng một Channel có sự khác biệt đáng kể.
-UN_C02 và UN_C03 nổi bật về hiệu quả acquisition và ROAS D30.
-GO_C01 có tổng doanh thu D30 cao nhất trong các Campaign.
-TI_C03 có ROAS D30 thấp nhất.
-
+- Hiệu quả giữa các Campaign trong cùng một Channel có sự khác biệt đáng kể.
+- UN_C02 và UN_C03 nổi bật về hiệu quả acquisition và ROAS D30.
+- GO_C01 có tổng doanh thu D30 cao nhất trong các Campaign.
+- TI_C03 có ROAS D30 thấp nhất.
 4.4. Funnel Analysis
-Tỷ lệ Install → Registration đạt 79.88%.
-Tỷ lệ Registration → Tutorial Completion đạt 61.76%.
-Có 6,997 lượt đăng ký chưa hoàn thành Tutorial.
-
+- Tỷ lệ Install → Registration đạt 79.88%.
+- Tỷ lệ Registration → Tutorial Completion đạt 61.76%.
+- Có 6,997 lượt đăng ký chưa hoàn thành Tutorial.
 4.5. Retention & Monetization
-D7 Retention toàn bộ người chơi đạt 9.48%.
-Google App Campaigns có D7 Retention cao nhất, trong khi TikTok Ads thấp nhất.
-Revenue per Install D30 có sự khác biệt giữa các nguồn acquisition, cho thấy khả năng tạo doanh thu của người chơi không đồng đều.
-
+- D7 Retention toàn bộ người chơi đạt 9.48%.
+- Google App Campaigns có D7 Retention cao nhất, trong khi TikTok Ads thấp nhất.
+- Revenue per Install D30 có sự khác biệt giữa các nguồn acquisition, cho thấy khả năng tạo doanh thu của người chơi không đồng đều.
 4.6. Creative Performance
-Hiệu quả Creative khác nhau ngay cả trong cùng một Campaign.
-GO_C01_CR03 có ROAS D30 cao nhất trong nhóm Creative được phân tích, đạt 17.12%.
-Social Proof – "Your next favorite puzzle" có ROAS D30 cao nhất trong các tổ hợp Hook – Angle.
-Progression – "Unlock the legendary hero" có Revenue per Install D30 cao nhất trong các tổ hợp được so sánh.
-
+- Hiệu quả Creative khác nhau ngay cả trong cùng một Campaign.
+- GO_C01_CR03 có ROAS D30 cao nhất trong nhóm Creative được phân tích, đạt 17.12%.
+- Social Proof – "Your next favorite puzzle" có ROAS D30 cao nhất trong các tổ hợp Hook – Angle.
+- Progression – "Unlock the legendary hero" có Revenue per Install D30 cao nhất trong các tổ hợp được so sánh.
 4.7. Format & Video Length
-Static có CPI thấp nhất, D7 Retention và ROAS D30 cao nhất trong các định dạng được phân tích.
-Video 30 giây mang lại tổng lượt cài đặt lớn nhất.
-Video 15 giây có hiệu quả tương đối thấp hơn các Format còn lại.
-
+- Static có CPI thấp nhất, D7 Retention và ROAS D30 cao nhất trong các định dạng được phân tích.
+- Video 30 giây mang lại tổng lượt cài đặt lớn nhất.
+- Video 15 giây có hiệu quả tương đối thấp hơn các Format còn lại.
 4.8. Performance Trends
-CPI tăng từ $1.57 lên $2.29 trong giai đoạn đầu và cuối kỳ được so sánh.
-CTR giảm từ khoảng 1.95% xuống 1.42%.
-D7 Retention và ROAS D30 cũng có xu hướng suy giảm.
-Hiệu quả acquisition và chất lượng người chơi có dấu hiệu yếu đi theo thời gian.
-
+- CPI tăng từ $1.57 lên $2.29 trong giai đoạn đầu và cuối kỳ được so sánh.
+- CTR giảm từ khoảng 1.95% xuống 1.42%.
+- D7 Retention và ROAS D30 cũng có xu hướng suy giảm.
+- Hiệu quả acquisition và chất lượng người chơi có dấu hiệu yếu đi theo thời gian.
 4.9. Budget Allocation
-Unity Ads và ironSource có hiệu quả tương đối tốt về CPI và ROAS.
-Google App Campaigns có lợi thế về Retention và Revenue per Install.
-TikTok Ads có hiệu quả doanh thu thấp nhất.
-Không có kênh nào đạt ROAS D30 trên 100%.
+- Unity Ads và ironSource có hiệu quả tương đối tốt về CPI và ROAS.
+- Google App Campaigns có lợi thế về Retention và Revenue per Install.
+- TikTok Ads có hiệu quả doanh thu thấp nhất.
+- Không có kênh nào đạt ROAS D30 trên 100%.
 
 6. Recommendations
 6.1. Optimize Acquisition Channel Mix
