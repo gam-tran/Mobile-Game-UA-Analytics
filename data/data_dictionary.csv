@@ -1,0 +1,30 @@
+﻿file,field,definition
+daily_campaign_creative.csv,install_date,Ngày ghi nhận cohort cài đặt (2026-01-01 đến 2026-03-31)
+daily_campaign_creative.csv,channel,Kênh quảng cáo
+daily_campaign_creative.csv,campaign_id,Mã chiến dịch
+daily_campaign_creative.csv,creative_id,Mã mẫu quảng cáo
+daily_campaign_creative.csv,country,Quốc gia
+daily_campaign_creative.csv,platform,Hệ điều hành
+daily_campaign_creative.csv,impressions,Lượt hiển thị
+daily_campaign_creative.csv,clicks,Lượt nhấp
+daily_campaign_creative.csv,installs,Lượt cài đặt được attribution
+daily_campaign_creative.csv,registrations,Số người hoàn tất đăng ký/onboarding cơ bản
+daily_campaign_creative.csv,tutorial_completions,Số người hoàn thành tutorial
+daily_campaign_creative.csv,retained_d1,Số người quay lại D1
+daily_campaign_creative.csv,retained_d7,Số người quay lại D7
+daily_campaign_creative.csv,payers_d7,Số người chơi phát sinh ít nhất một giao dịch mua trong 7 ngày đầu; dữ liệu mô phỏng theo tỷ lệ chuyển đổi riêng từng kênh trong nhóm retained_d7.
+daily_campaign_creative.csv,ad_revenue_d7_usd,"Doanh thu quảng cáo tích lũy trong 7 ngày đầu (USD), dữ liệu mô phỏng."
+daily_campaign_creative.csv,iap_revenue_d7_usd,"Doanh thu mua hàng trong ứng dụng trong 7 ngày đầu (USD), mô phỏng từ payers_d7 và ARPPU giả định theo kênh/quốc gia/nền tảng."
+daily_campaign_creative.csv,total_revenue_d7_usd,Tổng doanh thu D7 (USD) = ad_revenue_d7_usd + iap_revenue_d7_usd.
+daily_campaign_creative.csv,total_revenue_d30_usd,"Tổng doanh thu D30 dự phóng (USD), gồm doanh thu quảng cáo D30 mô phỏng ban đầu và IAP D30 ước tính bằng 1,45 lần IAP D7."
+daily_campaign_creative.csv,spend_usd,"Chi phí quảng cáo, USD"
+creative_metadata.csv,angle,Góc truyền thông của Creative
+creative_metadata.csv,hook,Hook mở đầu quảng cáo
+creative_metadata.csv,format,"Định dạng creative: Video, Static hoặc Playable. Video có thời lượng 15 hoặc 30 giây; Static/Playable có video_length_sec = 0."
+creative_metadata.csv,video_length_sec,Thời lượng video (giây); bằng 0 với Static và Playable.
+creative_summary.csv,ctr,CTR = clicks / impressions
+creative_summary.csv,cvr_click_to_install,Click-to-install CVR = installs / clicks
+creative_summary.csv,cpi_usd,CPI = spend / installs
+creative_summary.csv,ipm,IPM = installs / impressions × 1.000
+creative_summary.csv,roas_d7,ROAS D7 = revenue D7 / spend
+creative_summary.csv,roas_d30,ROAS D30 = revenue D30 / spend
