@@ -176,7 +176,7 @@ Project structure is illustrative and should be updated to match the final repos
 
 ## Live Power BI Dashboard
 
-[View Interactive Dashboard](https://app.powerbi.com/links/Mk7JSQF9tJ?ctid=e7572e92-7aee-4713-a3c4-ba64888ad45f&pbi_source=linkShare&bookmarkGuid=4d07740e-1ee9-4f3c-b9e0-f6756b7dd55a)
+[View Interactive Dashboard](https://app.powerbi.com/links/Mk7JSQF9tJ?ctid=e7572e92-7aee-4713-a3c4-ba64888ad45f&pbi_source=linkShare)
 
 10. Conclusion
 Dự án sử dụng SQL để phân tích hiệu quả User Acquisition từ cấp Channel, Campaign đến Creative, đồng thời đánh giá chất lượng người chơi thông qua Funnel, Retention và Monetization.
