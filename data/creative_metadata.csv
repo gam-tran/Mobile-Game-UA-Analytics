@@ -1,0 +1,46 @@
+﻿creative_id,campaign_id,channel,campaign_name,angle,hook,format,video_length_sec,creative_concept
+ME_C01_CR01,ME_C01,Meta Ads,Meta Ads - Gameplay,Gameplay Demo,Can you beat level 8?,Playable,0,Gameplay concept 1
+ME_C01_CR02,ME_C01,Meta Ads,Meta Ads - Gameplay,Challenge,One move changes everything,Video,15,Gameplay concept 2
+ME_C01_CR03,ME_C01,Meta Ads,Meta Ads - Gameplay,Progression,Unlock the legendary hero,Video,30,Gameplay concept 3
+ME_C02_CR01,ME_C02,Meta Ads,Meta Ads - Rewarded Challenge,Challenge,Unlock the legendary hero,Video,15,Rewarded Challenge concept 1
+ME_C02_CR02,ME_C02,Meta Ads,Meta Ads - Rewarded Challenge,Progression,Only 1% finish this level,Video,30,Rewarded Challenge concept 2
+ME_C02_CR03,ME_C02,Meta Ads,Meta Ads - Rewarded Challenge,Social Proof,Your next favorite puzzle,Static,0,Rewarded Challenge concept 3
+ME_C03_CR01,ME_C03,Meta Ads,Meta Ads - Character Story,Progression,Your next favorite puzzle,Video,30,Character Story concept 1
+ME_C03_CR02,ME_C03,Meta Ads,Meta Ads - Character Story,Social Proof,Can you beat level 8?,Static,0,Character Story concept 2
+ME_C03_CR03,ME_C03,Meta Ads,Meta Ads - Character Story,Reward,One move changes everything,Playable,0,Character Story concept 3
+TI_C01_CR01,TI_C01,TikTok Ads,TikTok Ads - Gameplay,Gameplay Demo,Can you beat level 8?,Playable,0,Gameplay concept 1
+TI_C01_CR02,TI_C01,TikTok Ads,TikTok Ads - Gameplay,Challenge,One move changes everything,Video,15,Gameplay concept 2
+TI_C01_CR03,TI_C01,TikTok Ads,TikTok Ads - Gameplay,Progression,Unlock the legendary hero,Video,30,Gameplay concept 3
+TI_C02_CR01,TI_C02,TikTok Ads,TikTok Ads - Rewarded Challenge,Challenge,Unlock the legendary hero,Video,15,Rewarded Challenge concept 1
+TI_C02_CR02,TI_C02,TikTok Ads,TikTok Ads - Rewarded Challenge,Progression,Only 1% finish this level,Video,30,Rewarded Challenge concept 2
+TI_C02_CR03,TI_C02,TikTok Ads,TikTok Ads - Rewarded Challenge,Social Proof,Your next favorite puzzle,Static,0,Rewarded Challenge concept 3
+TI_C03_CR01,TI_C03,TikTok Ads,TikTok Ads - Character Story,Progression,Your next favorite puzzle,Video,30,Character Story concept 1
+TI_C03_CR02,TI_C03,TikTok Ads,TikTok Ads - Character Story,Social Proof,Can you beat level 8?,Static,0,Character Story concept 2
+TI_C03_CR03,TI_C03,TikTok Ads,TikTok Ads - Character Story,Reward,One move changes everything,Playable,0,Character Story concept 3
+GO_C01_CR01,GO_C01,Google App Campaigns,Google App Campaigns - Gameplay,Gameplay Demo,Can you beat level 8?,Playable,0,Gameplay concept 1
+GO_C01_CR02,GO_C01,Google App Campaigns,Google App Campaigns - Gameplay,Challenge,One move changes everything,Video,15,Gameplay concept 2
+GO_C01_CR03,GO_C01,Google App Campaigns,Google App Campaigns - Gameplay,Progression,Unlock the legendary hero,Video,30,Gameplay concept 3
+GO_C02_CR01,GO_C02,Google App Campaigns,Google App Campaigns - Rewarded Challenge,Challenge,Unlock the legendary hero,Video,15,Rewarded Challenge concept 1
+GO_C02_CR02,GO_C02,Google App Campaigns,Google App Campaigns - Rewarded Challenge,Progression,Only 1% finish this level,Video,30,Rewarded Challenge concept 2
+GO_C02_CR03,GO_C02,Google App Campaigns,Google App Campaigns - Rewarded Challenge,Social Proof,Your next favorite puzzle,Static,0,Rewarded Challenge concept 3
+GO_C03_CR01,GO_C03,Google App Campaigns,Google App Campaigns - Character Story,Progression,Your next favorite puzzle,Video,30,Character Story concept 1
+GO_C03_CR02,GO_C03,Google App Campaigns,Google App Campaigns - Character Story,Social Proof,Can you beat level 8?,Static,0,Character Story concept 2
+GO_C03_CR03,GO_C03,Google App Campaigns,Google App Campaigns - Character Story,Reward,One move changes everything,Playable,0,Character Story concept 3
+UN_C01_CR01,UN_C01,Unity Ads,Unity Ads - Gameplay,Gameplay Demo,Can you beat level 8?,Playable,0,Gameplay concept 1
+UN_C01_CR02,UN_C01,Unity Ads,Unity Ads - Gameplay,Challenge,One move changes everything,Video,15,Gameplay concept 2
+UN_C01_CR03,UN_C01,Unity Ads,Unity Ads - Gameplay,Progression,Unlock the legendary hero,Video,30,Gameplay concept 3
+UN_C02_CR01,UN_C02,Unity Ads,Unity Ads - Rewarded Challenge,Challenge,Unlock the legendary hero,Video,15,Rewarded Challenge concept 1
+UN_C02_CR02,UN_C02,Unity Ads,Unity Ads - Rewarded Challenge,Progression,Only 1% finish this level,Video,30,Rewarded Challenge concept 2
+UN_C02_CR03,UN_C02,Unity Ads,Unity Ads - Rewarded Challenge,Social Proof,Your next favorite puzzle,Static,0,Rewarded Challenge concept 3
+UN_C03_CR01,UN_C03,Unity Ads,Unity Ads - Character Story,Progression,Your next favorite puzzle,Video,30,Character Story concept 1
+UN_C03_CR02,UN_C03,Unity Ads,Unity Ads - Character Story,Social Proof,Can you beat level 8?,Static,0,Character Story concept 2
+UN_C03_CR03,UN_C03,Unity Ads,Unity Ads - Character Story,Reward,One move changes everything,Playable,0,Character Story concept 3
+IR_C01_CR01,IR_C01,ironSource,ironSource - Gameplay,Gameplay Demo,Can you beat level 8?,Playable,0,Gameplay concept 1
+IR_C01_CR02,IR_C01,ironSource,ironSource - Gameplay,Challenge,One move changes everything,Video,15,Gameplay concept 2
+IR_C01_CR03,IR_C01,ironSource,ironSource - Gameplay,Progression,Unlock the legendary hero,Video,30,Gameplay concept 3
+IR_C02_CR01,IR_C02,ironSource,ironSource - Rewarded Challenge,Challenge,Unlock the legendary hero,Video,15,Rewarded Challenge concept 1
+IR_C02_CR02,IR_C02,ironSource,ironSource - Rewarded Challenge,Progression,Only 1% finish this level,Video,30,Rewarded Challenge concept 2
+IR_C02_CR03,IR_C02,ironSource,ironSource - Rewarded Challenge,Social Proof,Your next favorite puzzle,Static,0,Rewarded Challenge concept 3
+IR_C03_CR01,IR_C03,ironSource,ironSource - Character Story,Progression,Your next favorite puzzle,Video,30,Character Story concept 1
+IR_C03_CR02,IR_C03,ironSource,ironSource - Character Story,Social Proof,Can you beat level 8?,Static,0,Character Story concept 2
+IR_C03_CR03,IR_C03,ironSource,ironSource - Character Story,Reward,One move changes everything,Playable,0,Character Story concept 3
