@@ -72,16 +72,19 @@ Dự án sử dụng SQL để tổng hợp, phân tích và đánh giá hiệu 
 - Budget Allocation: Xác định cơ hội phân bổ lại ngân sách.
 
 4. Key Findings
+
 4.1. Overall Marketing Performance
 Tổng chi phí quảng cáo đạt $40,206.58, thu hút 22,907 lượt cài đặt.
 CPI trung bình đạt $1.76.
 ROAS D7 đạt 5.82%, trong khi ROAS D30 đạt 8.72%.
 Hiệu quả doanh thu chưa tương xứng với chi phí đầu tư quảng cáo.
+
 4.2. Channel Performance
 Unity Ads: Dẫn đầu về số lượt cài đặt, có CPI thấp nhất và ROAS D30 cao nhất.
 Google App Campaigns: Có D7 Retention và Revenue per Install cao nhất.
 ironSource: Có hiệu quả tương đối cân bằng giữa chi phí acquisition và khả năng duy trì người chơi.
 TikTok Ads: Có D7 Retention và ROAS D30 thấp nhất.
+
 4.3. Campaign Performance
 Hiệu quả giữa các Campaign trong cùng một Channel có sự khác biệt đáng kể.
 UN_C02 và UN_C03 nổi bật về hiệu quả acquisition và ROAS D30.
